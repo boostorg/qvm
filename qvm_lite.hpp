@@ -1,5 +1,5 @@
 // QVM single header distribution. Do not edit.
-// Generated on Dec 25, 2025 from https://github.com/boostorg/qvm/tree/2e574dd.
+// Generated on Dec 30, 2026 from https://github.com/boostorg/qvm/tree/b4d6a92.
 
 // Latest published versions:
 //	https://raw.githubusercontent.com/boostorg/qvm/gh-pages/qvm.hpp
@@ -1377,7 +1377,7 @@ qvm_detail
     deduce_m_default
         {
         BOOST_QVM_STATIC_ASSERT(is_mat<M>::value);
-        typedef mat<typename mat_traits<M>::scalar_type,R,C> type;
+        typedef mat<S,R,C> type;
         };
 
     template <class M,int R,int C,class S>
@@ -1471,7 +1471,7 @@ qvm_detail
     deduce_v_default
         {
         BOOST_QVM_STATIC_ASSERT(is_vec<V>::value);
-        typedef vec<typename vec_traits<V>::scalar_type,D> type;
+        typedef vec<S,D> type;
         };
 
     template <class V,int D,class S>
@@ -11233,7 +11233,7 @@ qvm_detail
     deduce_q_default
         {
         BOOST_QVM_STATIC_ASSERT(is_quat<Q>::value);
-        typedef quat<typename quat_traits<Q>::scalar_type> type;
+        typedef quat<S> type;
         };
 
     template <class Q,class S>
