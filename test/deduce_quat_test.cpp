@@ -69,6 +69,9 @@ main()
     {
     same_type< boost::qvm::deduce_quat< q1<int> >::type, q1<int> >();
     check< q1<int>, q1<int>, q1<int> >();
+    same_type< boost::qvm::deduce_quat< q1<int>, float >::type, boost::qvm::quat<float> >();
+    check< q1<int>, float, boost::qvm::quat<float> >();
+    check< q1<float>, double, boost::qvm::quat<double> >();
 
     same_type< boost::qvm::deduce_quat< q2<int> >::type, q2<int> >();
     same_type< boost::qvm::deduce_quat< q2<int> >::type, q2<int> >();

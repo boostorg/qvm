@@ -73,6 +73,10 @@ main()
     same_type< boost::qvm::deduce_vec< v1<int,3>, 4 >::type, boost::qvm::vec<int,4> >();
     check< v1<int,3>, v1<int,3>, 3, v1<int,3> >();
     check< v1<int,3>, v1<float,3>, 4, boost::qvm::vec<float,4> >();
+    same_type< boost::qvm::deduce_vec< v1<int,3>, 3, float >::type, boost::qvm::vec<float,3> >();
+    same_type< boost::qvm::deduce_vec< v1<int,3>, 4, float >::type, boost::qvm::vec<float,4> >();
+    check< v1<int,3>, float, 3, boost::qvm::vec<float,3> >();
+    check< v1<float,3>, double, 3, boost::qvm::vec<double,3> >();
 
     same_type< boost::qvm::deduce_vec< v2<int,3> >::type, v2<int,3> >();
     same_type< boost::qvm::deduce_vec< v2<int,3>, 4 >::type, v2<int,4> >();

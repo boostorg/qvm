@@ -23,7 +23,7 @@ qvm_detail
     deduce_q_default
         {
         BOOST_QVM_STATIC_ASSERT(is_quat<Q>::value);
-        typedef quat<typename quat_traits<Q>::scalar_type> type;
+        typedef quat<S> type;
         };
 
     template <class Q,class S>

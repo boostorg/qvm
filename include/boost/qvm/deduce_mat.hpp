@@ -25,7 +25,7 @@ qvm_detail
     deduce_m_default
         {
         BOOST_QVM_STATIC_ASSERT(is_mat<M>::value);
-        typedef mat<typename mat_traits<M>::scalar_type,R,C> type;
+        typedef mat<S,R,C> type;
         };
 
     template <class M,int R,int C,class S>

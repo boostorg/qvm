@@ -24,7 +24,7 @@ qvm_detail
     deduce_v_default
         {
         BOOST_QVM_STATIC_ASSERT(is_vec<V>::value);
-        typedef vec<typename vec_traits<V>::scalar_type,D> type;
+        typedef vec<S,D> type;
         };
 
     template <class V,int D,class S>

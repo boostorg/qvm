@@ -75,6 +75,10 @@ main()
     same_type< boost::qvm::deduce_mat< m1<int,4,2>, 4, 4 >::type, boost::qvm::mat<int,4,4> >();
     check< m1<int,4,2>, m1<int,4,2>, 4, 2, m1<int,4,2> >();
     check< m1<int,4,2>, m1<float,4,2>, 4, 4, boost::qvm::mat<float,4,4> >();
+    same_type< boost::qvm::deduce_mat< m1<int,4,2>, 4, 2, float >::type, boost::qvm::mat<float,4,2> >();
+    same_type< boost::qvm::deduce_mat< m1<int,4,2>, 4, 4, float >::type, boost::qvm::mat<float,4,4> >();
+    check< m1<int,4,2>, float, 4, 2, boost::qvm::mat<float,4,2> >();
+    check< m1<float,4,2>, double, 4, 2, boost::qvm::mat<double,4,2> >();
 
     same_type< boost::qvm::deduce_mat< m2<int,4,2> >::type, m2<int,4,2> >();
     same_type< boost::qvm::deduce_mat< m2<int,4,2>, 4, 4 >::type, m2<int,4,4> >();
